@@ -29,7 +29,7 @@ docx2txt = "^0.8"
 
 [tool.poetry.dev-dependencies]
 flake8 = "^3.9.2"
-black = "^21.9b0"
+black = "^24.3"
 
 [tool.poetry.group.dev.dependencies]
 ipykernel = "^6.29.5"
