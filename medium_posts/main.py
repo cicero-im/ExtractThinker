@@ -396,7 +396,7 @@ def send_request_to_mistral(content: str) -> str:
         safe_prompt=False
     )
 
-    response = requests.post(url, headers=headers, data=payload.json().encode('utf-8'))
+    response = requests.post(url, headers=headers, data=payload.json().encode('utf-8'), timeout=60)
     response_json = response.json()
 
     # Extract the content from the response and convert it to a string
