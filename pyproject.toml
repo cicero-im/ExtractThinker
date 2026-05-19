@@ -24,7 +24,7 @@ azure-ai-formrecognizer = "^3.3.3"
 google-cloud-documentai = "^3.0.1"
 boto3 = "^1.34.161"
 pdfplumber = "^0.11.4"
-pypdf = "^5.1.0"
+pypdf = ">=5.1,<7.0"
 docx2txt = "^0.8"
 
 [tool.poetry.dev-dependencies]
